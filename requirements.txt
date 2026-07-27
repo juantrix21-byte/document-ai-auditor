@@ -1,0 +1,5 @@
+streamlit>=1.60,<2.0
+pandas>=2.2,<3.0
+numpy>=2.0,<3.0
+scikit-learn>=1.6,<2.0
+pypdf>=5.0,<7.0
