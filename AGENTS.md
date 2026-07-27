@@ -63,3 +63,18 @@ Technical work log for Document AI Auditor. `README.md` is the public product na
 - Define versioned Peruvian electronic-document rule packs.
 - Add annotated document fixtures and extraction-quality metrics.
 - Deploy the public demo and record its stable URL.
+
+### 2026-07-27 — GitHub publication
+
+#### Completed
+
+- Published the repository publicly at `https://github.com/juantrix21-byte/document-ai-auditor`.
+- Confirmed local and remote `main` point to commit `be1a227`.
+- Confirmed the local working tree is clean after publication.
+- Confirmed the initial GitHub Actions workflow completed successfully.
+
+#### Remaining publication work
+
+- Deploy the Streamlit application and record the stable demo URL.
+- Add repository topics, social preview, and demo URL metadata.
+- Link the live demo and source repository from the main portfolio.
